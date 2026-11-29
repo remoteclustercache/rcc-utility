@@ -1,0 +1,25 @@
+# cargo deny check licenses
+# same accepted list as about.toml (cargo-about), cargo-deny doesn't read that file
+
+[graph]
+# dev-dependencies aren't shipped, same as about.toml's ignore-dev-dependencies
+exclude-dev = true
+
+[licenses]
+allow = [
+    "MIT",
+    "Apache-2.0",
+    "BSD-2-Clause",
+    "BSD-3-Clause",
+    "Zlib",
+    "BSL-1.0",
+    "Unicode-3.0",
+    "Unicode-DFS-2016",
+]
+confidence-threshold = 0.8
+# the list is kept the same as about.toml, some entries may match no crate right now
+unused-allowed-license = "allow"
+
+# this project's own crate is not a third-party dependency, not checked
+[licenses.private]
+ignore = true

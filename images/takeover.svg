@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="310" viewBox="0 0 900 310" font-family="Helvetica, Arial, sans-serif">
+<style>.t{font-size:17px;font-weight:bold;fill:#111827}.pt{font-size:14px;font-weight:bold;fill:#475569}.nt{font-size:14px;font-weight:bold}.ns{font-size:12px;fill:#374151}.al{font-size:12px;fill:#1d4ed8}.c{font-size:13px;font-family:Menlo,Consolas,monospace;fill:#111827}</style>
+<rect width="900" height="310" fill="#ffffff"/>
+<text x="450.0" y="30" text-anchor="middle" class="t">Manual takeover (op=takeover)</text>
+<rect x="20" y="42" width="400" height="248" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="480" y="42" width="400" height="248" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<line x1="424" y1="155.0" x2="466" y2="155.0" stroke="#111827" stroke-width="2.5"/>
+<polygon points="476,155.0 464,148.0 464,162.0" fill="#111827"/>
+<text x="450.0" y="302" text-anchor="middle" class="c">rcc-utility op=takeover replica=&lt;ip&gt;:7380</text>
+<text x="220" y="62" text-anchor="middle" class="pt">before</text>
+<g><rect x="130.0" y="80" width="180" height="64" rx="8" fill="#fff7ed" stroke="#b45309" stroke-width="2"/><text x="220.0" y="106" text-anchor="middle" class="nt" fill="#b45309">master :6379</text><text x="220.0" y="126" text-anchor="middle" class="ns">slots 0-16383</text></g>
+<line x1="220" y1="144" x2="220.0" y2="176.0" stroke="#1d4ed8" stroke-width="2"/>
+<polygon points="220,186 225.0,176.0 215.0,176.0" fill="#1d4ed8"/>
+<text x="228.0" y="169.0" class="al">replication</text>
+<g><rect x="130.0" y="186" width="180" height="64" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/><text x="220.0" y="212" text-anchor="middle" class="nt" fill="#1d4ed8">replica :7380</text><text x="220.0" y="232" text-anchor="middle" class="ns">copy of :6379</text></g>
+<text x="680" y="62" text-anchor="middle" class="pt">after</text>
+<g><rect x="590.0" y="80" width="180" height="64" rx="8" fill="#fff7ed" stroke="#b45309" stroke-width="2"/><text x="680.0" y="106" text-anchor="middle" class="nt" fill="#b45309">master :7380</text><text x="680.0" y="126" text-anchor="middle" class="ns">slots 0-16383</text></g>
+<line x1="680" y1="144" x2="680.0" y2="176.0" stroke="#1d4ed8" stroke-width="2"/>
+<polygon points="680,186 685.0,176.0 675.0,176.0" fill="#1d4ed8"/>
+<text x="688.0" y="169.0" class="al">replication</text>
+<g><rect x="590.0" y="186" width="180" height="64" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/><text x="680.0" y="212" text-anchor="middle" class="nt" fill="#1d4ed8">replica :6379</text><text x="680.0" y="232" text-anchor="middle" class="ns">demoted, copy of :7380</text></g>
+</svg>

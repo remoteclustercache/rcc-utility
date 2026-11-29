@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" font-family="Helvetica, Arial, sans-serif">
+<style>.t{font-size:17px;font-weight:bold;fill:#111827}.pt{font-size:14px;font-weight:bold;fill:#475569}.nt{font-size:14px;font-weight:bold}.ns{font-size:12px;fill:#374151}.al{font-size:12px;fill:#1d4ed8}.c{font-size:13px;font-family:Menlo,Consolas,monospace;fill:#111827}</style>
+<rect width="900" height="330" fill="#ffffff"/>
+<text x="450.0" y="30" text-anchor="middle" class="t">Resume after a failed takeover (op=takeover_resume)</text>
+<rect x="20" y="42" width="400" height="268" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="480" y="42" width="400" height="268" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<line x1="424" y1="165.0" x2="466" y2="165.0" stroke="#111827" stroke-width="2.5"/>
+<polygon points="476,165.0 464,158.0 464,172.0" fill="#111827"/>
+<text x="450.0" y="322" text-anchor="middle" class="c">rcc-utility op=takeover_resume master=&lt;ip&gt;:6379</text>
+<text x="220" y="62" text-anchor="middle" class="pt">before</text>
+<g><rect x="130.0" y="80" width="180" height="64" rx="8" fill="#fef2f2" stroke="#b91c1c" stroke-width="2"/><text x="220.0" y="106" text-anchor="middle" class="nt" fill="#b91c1c">master :6379</text><text x="220.0" y="126" text-anchor="middle" class="ns">writes paused for takeover</text></g>
+<g opacity="0.55"><rect x="130.0" y="186" width="180" height="64" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="6 4"/><text x="220.0" y="212" text-anchor="middle" class="nt" fill="#1d4ed8">replica :7380</text><text x="220.0" y="232" text-anchor="middle" class="ns">down mid takeover</text></g>
+<text x="680" y="62" text-anchor="middle" class="pt">after</text>
+<g><rect x="590.0" y="80" width="180" height="64" rx="8" fill="#fff7ed" stroke="#b45309" stroke-width="2"/><text x="680.0" y="106" text-anchor="middle" class="nt" fill="#b45309">master :6379</text><text x="680.0" y="126" text-anchor="middle" class="ns">writes resumed</text></g>
+<g opacity="0.55"><rect x="590.0" y="186" width="180" height="64" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="6 4"/><text x="680.0" y="212" text-anchor="middle" class="nt" fill="#1d4ed8">replica :7380</text><text x="680.0" y="232" text-anchor="middle" class="ns">still down, resyncs on restart</text></g>
+<text x="680" y="276" text-anchor="middle" class="ns">if :7380 answers it was promoted, :6379 stays paused</text>
+</svg>
